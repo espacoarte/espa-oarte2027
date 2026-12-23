@@ -1,0 +1,14 @@
+ESPAÇO ARTE – SITE ATUALIZADO
+
+Como usar:
+1. Extraia esta pasta.
+2. Abra a pasta espaco_arte_site_atualizado no VS Code.
+3. Abra o arquivo index.html no navegador (ou use Live Server).
+
+Estrutura:
+- index.html
+- style.css
+- script.js
+- images/ (fotos enviadas e logo recortado da arte da equipe)
+
+As imagens genéricas foram substituídas por fotos enviadas. A arte da equipe 2027 foi usada como imagem única da seção de equipe, preservando os nomes e retratos que aparecem nela.
